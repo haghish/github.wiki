@@ -30,9 +30,10 @@ package versions.
 Example(s)
 =================
                     
-    download adoedit package from SSC, along wi
-> th its version
-            . pkgzip adoedit
+download adoedit package from SSC, along with i
+> ts version
+
+    . pkgzip adoedit
                     
                     
 Author
