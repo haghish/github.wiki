@@ -3,8 +3,7 @@ _v. 1.0.0_
 Title
 =====
 
-__sscminer__ - mines and archives SSC packages 
-> based on their updates
+__sscminer__ - mines and archives SSC packages based on their updates
 
 Syntax
 ======
@@ -15,54 +14,40 @@ Syntax
 Description
 ===========
 
-__sscminer__ mines packages on SSC server and s
-> ummarizes them in a data set. 
-it also list the files that are installable wit
-> hin each packages and categorizes 
-them based on the Stata programming language th
-> ey are using (ado, mata, dlg, etc.)
+__sscminer__ mines packages on SSC server and summarizes them in a data set. 
+it also list the files that are installable within each packages and categorizes 
+them based on the Stata programming language they are using (ado, mata, dlg, etc.)
 
-originally, the archive was developed for educa
-> tion purpose. 
+originally, the archive was developed for education purpose. 
 
 Options
 =======
 
-The __github__ command also takes several optio
-> ns for installing a package or 
-searching for a keyword. The table shows the op
-> tions accordingly:
+The __github__ command also takes several options for installing a package or 
+searching for a keyword. The table shows the options accordingly:
 
-| _option_    |  _Description_                 
->                                           |
-|:------------|:-------------------------------
-> ------------------------------------------|
-| save(_str_) | specifies the name of the data 
-> set to include packages information |
-| download   | downloads and archives SSC packa
-> ges in zip files |
+| _option_    |  _Description_                                                           |
+|:------------|:-------------------------------------------------------------------------|
+| save(_str_) | specifies the name of the data set to include packages information |
+| download   | downloads and archives SSC packages in zip files |
 
 Example(s)
 =================
 
-    mine Stata packages on SSC without download
-> ing any package
+    mine Stata packages on SSC without downloading any package
             . sscminer, save("archive.dta")
 
     mine stata packages and download the files
-            . sscminer, save("archive.dta") downloa
-> d
+            . sscminer, save("archive.dta") download
 
 Author
 ======
 
 E. F. Haghish   
-Department of Mathematics and Computer Science 
-> (IMADA)    
+Department of Mathematics and Computer Science (IMADA)    
 University of Southern Denmark    
 
 - - -
 
 This help file was dynamically produced by 
-[MarkDoc Literate Programming package](http://w
-> ww.haghish.com/markdoc/) 
+[MarkDoc Literate Programming package](http://www.haghish.com/markdoc/) 
