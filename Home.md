@@ -1,7 +1,7 @@
 The __github__ package includes several script files. The documentation is written 
 within each file and exported using [markdoc](https://github.com/haghish/markdoc) 
 package. The code for generating the Stata help files and Markdown documentation is 
-stored in [make.do](https://github.com/haghish/github/blob/master/make.do) file.
+stored in the [make.do](https://github.com/haghish/github/blob/master/make.do) file.
 
 Main documentation
 ------------------
