@@ -15,3 +15,9 @@ List of included help files
 - [[abspath]] a program for returning absolute file path
 - [[findall]] a program used by __github__ to carry out extended search
 
+### Author
+
+E. F. Haghish  
+University of Göttingen  
+haghish@med.uni-goettingen.de  
+https://github.com/haghish
