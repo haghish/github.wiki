@@ -1,4 +1,7 @@
-The __`github`__ package includes several script files. The documentation of these files is listed below:
+The __github__ package includes several script files. The documentation is written 
+within each script file and exported using [markdoc](github.com/haghish/markdoc) 
+package. The code for generating the Stata help files and Markdown documentation is 
+stored in [make.do](github.com/haghish/github/blob/master/make.do) file.
 
 Main documentation
 ------------------
